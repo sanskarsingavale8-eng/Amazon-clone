@@ -1,0 +1,345 @@
+* {
+    margin: 0;
+    font-family: Arial;
+    border: border-box; /* for padding and border to be included in element's total width and height */
+}
+
+.navbar{
+    height: 60px;
+    background-color: #0F1111;
+    color:white;
+    display: flex;
+    align-items: center; /* to align items vertically center */
+    justify-content: space-evenly;
+}
+
+.nav-logo{
+    height:50px;
+    width:100px;
+}
+.logo {
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+     height:50px;
+     width:100%;
+}
+
+.border{
+    border: 2px solid transparent;
+}
+
+.border:hover{
+    border: 2px solid white;
+}
+
+/* box-2 */
+
+.add1 {
+color: #cccccc;
+font-size: .85rem; /*adding rem for responsiveness; as width decreses font size decreases*/
+margin-left:24px;
+}
+
+.add2{
+font-size: 1rem;
+margin-left:3px;
+}
+
+/* for adding india and the location icon in one line .. we will use a trick that is flex 
+we just need to do dsplay as flex of the div tag that contain both*/
+
+.add-icon{
+    display: flex;
+    align-items: center; /* to align vertically center */
+
+}
+
+
+/* box-3 */
+
+.nav-search{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: blue;
+    width: 625px;
+    height: 40px;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    
+}
+
+.nav-search:hover {
+    border: 3px solid #febd68;
+}
+
+.select-search{
+    background-color: #f3f3f3;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    width: 50px;
+    text-align: center;
+    border: none;
+
+
+}
+
+.search-input{
+    width: 100%;
+    font-size: 1rem; 
+    border: none;
+}
+
+.search-icon{
+width: 45px;
+display: flex;
+justify-content: center;
+align-items: center;
+background-color: #febd68; 
+font-size: 1.2rem;
+border-top-right-radius: 3px;
+border-bottom-right-radius: 3px;
+color:#0F1111
+}
+
+/* box-4 */
+
+.sign-in1{
+    font-size: .65rem;
+    font-weight: 700;
+}
+
+.sign-in2{
+     font-size: .85rem;
+     font-weight: 700;
+}
+
+/* box-5 */
+
+.r-o1{
+    font-size: .65rem;
+    font-weight: 700;
+}
+
+.r-o2{
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+/* box-6  */
+
+.nav-cart i {              /* i is used for selecting the icon or can be used o select all the icons in one div tag */
+    font-size: 27px;
+
+}
+
+.nav-cart{
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+/** panel **/
+
+.panel{
+    height: 40px;
+    background-color: #222f3d;
+    color: white;
+    display: flex;
+    align-items: center;
+     justify-content: space-evenly;
+}
+
+.panel-all{
+    font-weight:700;
+}
+
+.panel-ops p {                          /* p for all paragraph tags            */
+    display:inline; 
+   margin: 7px;
+   
+}
+
+.panel-ops{
+    width:70%; 
+    font-size:.9rem;
+    font-weight: 700;
+}
+
+.panel-deals{
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+
+/** hero section **/
+
+.hero-section{
+    background-image: url("hero_image.jpg");
+    background-size: cover;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+  
+}
+
+.hero-msg{
+    background-color: white;
+    color: black;
+    height: 35px;
+    display: flex;
+    align-items: center;
+   justify-content:center; 
+   font-size: .85rem;
+   width: 85%;
+   position: bottom;
+   margin-bottom: 25px;
+   
+}
+
+.hero-msg a {
+    color: #007185;
+}
+
+/** shop section **/
+
+.shop-section{
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+    
+}
+
+.box {
+    border: 2px solid black;
+   height: 400px;
+   width: 23%;
+   background-color: white; 
+   margin-top: 15px; 
+   padding: 20px 0px 15px;
+}
+
+.box-img{
+    height: 300px;
+   margin-top:1rem;
+    margin-bottom:1rem;
+background-size: cover;
+}
+
+.box-content  {
+   margin-left:1rem;
+    margin-right:1rem;
+
+}
+
+
+.box-content u {
+   color:#007185;
+}
+
+.foot-panel1{
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: .85rem;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.foot-panel2{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #263241;
+    color: white;
+}
+
+.foot-panel2 p {
+    margin-top: 14px;
+}
+
+.line{
+    margin-top: 35px;
+    margin-bottom:50px;
+}
+
+.foot-panel3{
+    height: 70px;
+    background-color: #263241;
+    border-top: 0.1px solid  #3c4b5f;
+    color:white;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+}
+
+.logo2 {
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+
+}
+
+.userinfo{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.userinfo p {
+    height:35px;
+    align-items: center;
+    display: flex;
+    padding: 0 10px;
+    border:.1px solid white;
+    
+margin-left: 35px;
+}
+
+.content-panel{
+    display: flex;
+    flex-wrap: wrap;;
+    justify-content: space-evenly;
+    background-color:#121820;
+    color: white;
+    height: 300px;
+    padding-left: 20px;
+    
+}
+
+.sen{
+    margin-left: 15px;
+    margin-right: 15px;
+    width: 15%;
+    margin-top: 35px;
+}
+
+.end-panel{
+    background-color:#080d0f;
+    height: 100px;
+    color: white;
+    font-weight: 700;
+    justify-content: center;
+    align-items: center;
+}
+
+.row-1{
+    display:flex;
+    justify-content: center;
+}
+.row-1 a {
+    margin: 10px;
+}
+
+.row-2{
+    display:flex;
+    justify-content: center;
+    margin:10px;
+}
+
+.row-2 p {
+
+    margin:10px;
+}
